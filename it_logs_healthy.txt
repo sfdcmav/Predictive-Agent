@@ -1,0 +1,5 @@
+[2025-11-12 10:00:01] [INFO] [SAP-PI] Message received from 'SysA'
+[2025-11-12 10:00:02] [INFO] [SAP-PI] Message processed successfully.
+[2025-11-12 10:00:03] [INFO] [SAP-Basis] Health check OK.
+[2025-11-12 10:00:04] [INFO] [SAP-PI] Message received from 'SysB'
+[2025-11-12 10:00:05] [INFO] [SAP-PI] Message processed successfully.

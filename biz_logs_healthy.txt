@@ -1,0 +1,5 @@
+[2025-11-12 10:00:01] [INFO] [IS-U] Payment received from 'Acct 1001'
+[2025-11-12 10:00:02] [INFO] [IS-U] Payment received from 'Acct 1002'
+[2025-11-12 10:00:03] [INFO] [IS-U] Payment received from 'Acct 1003'
+[2025-11-12 10:00:04] [INFO] [IS-U] New bill generated for 'Acct 1001'
+[2025-11-12 10:00:05] [INFO] [IS-U] Payment received from 'Acct 1004'

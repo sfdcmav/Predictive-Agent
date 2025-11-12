@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Predictive Agent Platform Canvas</title>
+    <!-- 1. Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 2. Set up Inter font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- 3. Load Lucide Icons - Corrected URL -->
+    <script src="https://unpkg.com/lucide@0.395.0/dist/umd/lucide.js"></script>
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Custom scrollbar for a cleaner look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #2d3748; /* gray-800 */
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #4a5568; /* gray-600 */
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #718096; /* gray-500 */
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-100 min-h-screen p-4 md:p-8">
+    <div class="container mx-auto">
+        
+        <!-- Main Title -->
+        <header class="text-center mb-8 md:mb-12">
+            <h1 class="text-3xl md:text-5xl font-bold text-white mb-2 flex items-center justify-center gap-4">
+                <i data-lucide="layout-dashboard"></i>
+                The Predictive Agent Platform
+            </h1>
+            <h2 class="text-xl md:text-2xl text-blue-300">Our Reusable "Factory" for Proactive Operations</h2>
+        </header>
+
+        <!-- Main 3-Column Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+
+            <!-- 
+            ==================================================
+            COLUMN 1: Managed Services (AMS) Transformation
+            (from GenAI_AMS_Roadmap_Haritha.pptx)
+            ==================================================
+            -->
+            <div class="flex flex-col gap-6">
+                <!-- Column Title Card -->
+                <div class="bg-gray-800 p-6 rounded-xl shadow-xl border border-blue-900/50">
+                    <h3 class="text-2xl font-semibold text-blue-300 mb-4 text-center flex items-center justify-center gap-3">
+                        <i data-lucide="server-cog"></i>
+                        Application 1: Managed Services (AMS)
+                    </h3>
+                    <p class="text-center text-gray-400">Transforming our *internal* operations from reactive to predictive.</p>
+                </div>
+                
+                <!-- Use Case Card: Proactive Incident Predictor -->
+                <div class="use-case-card bg-gray-800 p-6 rounded-lg shadow-lg border border-transparent transition-all duration-300 transform hover:scale-103 hover:shadow-2xl hover:border-blue-500 cursor-pointer"
+                     data-links="input,brain,knowledge">
+                    <h4 class="text-lg font-bold text-blue-300 mb-3 flex items-center gap-2">
+                        <i data-lucide="alert-triangle"></i>
+                        Proactive Incident Predictor (UC 3)
+                    </h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><strong class="text-yellow-300">Input Data:</strong> Historical SNOW tickets + SAP monitoring trends.</li>
+                        <li><strong class="text-yellow-300">Prediction:</strong> "Predicts performance degradation in next 4 hours." "Flags certificate expiry."</li>
+                        <li><strong class="text-yellow-300">Automated Action:</strong> "Opens a preventive maintenance task in SNOW *before* failure."</li>
+                    </ul>
+                </div>
+
+                <!-- Use Case Card: AI Operations Copilot -->
+                <div class="use-case-card bg-gray-800 p-6 rounded-lg shadow-lg border border-transparent transition-all duration-300 transform hover:scale-103 hover:shadow-2xl hover:border-blue-500 cursor-pointer"
+                     data-links="input,brain,knowledge">
+                    <h4 class="text-lg font-bold text-blue-300 mb-3 flex items-center gap-2">
+                        <i data-lucide="bot"></i>
+                        AI Operations Copilot (UC 2)
+                    </h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><strong class="text-yellow-300">Input Data:</strong> Live SNOW tickets, SolMan alerts, SAP logs (ST22, SM50).</li>
+                        <li><strong class="text-yellow-300">Analysis:</strong> "Diagnoses root cause as runaway query." "Identifies hung work process."</li>
+                        <li><strong class="text-yellow-300">Automated Action:</strong> "Executes playbook autonomously: terminates session, retries failed job."</li>
+                    </ul>
+                </div>
+
+                <!-- Use Case Card: Automated RCA Agent -->
+                <div class="use-case-card bg-gray-800 p-6 rounded-lg shadow-lg border border-transparent transition-all duration-300 transform hover:scale-103 hover:shadow-2xl hover:border-blue-500 cursor-pointer"
+                     data-links="input,brain,knowledge">
+                    <h4 class="text-lg font-bold text-blue-300 mb-3 flex items-center gap-2">
+                        <i data-lucide="search-check"></i>
+                        Automated RCA Agent (UC 6)
+                    </h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><strong class="text-yellow-300">Input Data:</strong> Multiple SNOW incidents, ST22 dumps, system traces.</li>
+                        <li><strong class="text-yellow-300">Analysis:</strong> "Correlates all data to detect pattern (e.g., memory misconfiguration)."</li>
+                        <li><strong class="text-yellow-300">Automated Action:</strong> "Auto-generates RCA report with fix recommendation and attaches to SNOW Problem."</li>
+                    </ul>
+                </div>
+
+                <!-- Use Case Card: SLA Compliance Agent -->
+                <div class="use-case-card bg-gray-800 p-6 rounded-lg shadow-lg border border-transparent transition-all duration-300 transform hover:scale-103 hover:shadow-2xl hover:border-blue-500 cursor-pointer"
+                     data-links="input,brain,knowledge">
+                    <h4 class="text-lg font-bold text-blue-300 mb-3 flex items-center gap-2">
+                        <i data-lucide="shield-alert"></i>
+                        SLA Compliance Agent (UC 4)
+                    </h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><strong class="text-yellow-300">Input Data:</strong> SNOW ticket trends, DB lock errors, patch data.</li>
+                        <li><strong class="text-yellow-300">Prediction:</strong> "Predicts P2 incidents will increase by 50%... Notifies Service Manager *before* breach."</li>
+                        <li><strong class="text-yellow-300">Automated Action:</strong> "Suggests corrective actions (e.g., Roll back of changes)."</li>
+                    </ul>
+                </div>
+
+                <!-- NEW: Use Case Card: Customer Health Monitor -->
+                <div class="use-case-card bg-gray-800 p-6 rounded-lg shadow-lg border border-transparent transition-all duration-300 transform hover:scale-103 hover:shadow-2xl hover:border-blue-500 cursor-pointer"
+                     data-links="input,brain,knowledge">
+                    <h4 class="text-lg font-bold text-blue-300 mb-3 flex items-center gap-2">
+                        <i data-lucide="heart-pulse"></i>
+                        Customer Health Monitor (UC 5)
+                    </h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><strong class="text-yellow-300">Input Data:</strong> Ticket comments, SNOW surveys, meeting notes.</li>
+                        <li><strong class="text-yellow-300">Prediction:</strong> "Analyzes sentiment; flags account as 'At Risk' based on negative trend."</li>
+                        <li><strong class="text-yellow-300">Automated Action:</strong> "Sends report to Delivery Head for proactive intervention."</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 
+            ==================================================
+            COLUMN 2: CORE FRAMEWORK (The "Factory")
+            ==================================================
+            -->
+            <div class="flex flex-col gap-6">
+                <!-- Main "Factory" Card -->
+                <div class="bg-gray-700 p-6 rounded-xl shadow-2xl border-2 border-yellow-400 sticky top-6">
+                    <h3 class="text-2xl font-semibold text-yellow-300 mb-6 text-center flex items-center justify-center gap-3">
+                        <i data-lucide="factory"></i>
+                        The Core Framework
+                    </h3>
+                    
+                    <div id="factory-flow" class="space-y-4">
+                        
+                        <!-- 1. Input -->
+                        <div id="input-box" class="bg-gray-800/50 p-4 rounded-lg border border-gray-600 transition-all duration-300">
+                            <h4 class="text-xl font-bold text-center mb-2 flex items-center justify-center gap-2">
+                                <i data-lucide="database"></i>
+                                🚚 The "Input"
+                            </h4>
+                            <p class="text-sm text-gray-200 text-center">
+                                A flexible pipeline that can ingest *any* data source: logs, SAP tables, meter reads, tickets, etc.
+                            </p>
+                        </div>
+                        
+                        <!-- Arrow -->
+                        <div class="flex justify-center">
+                            <i data-lucide="arrow-down" class="text-yellow-400 h-8 w-8"></i>
+                        </div>
+                        
+                        <!-- 2. Brain -->
+                        <div id="brain-box" class="bg-gray-800/50 p-4 rounded-lg border border-gray-600 transition-all duration-300">
+                             <h4 class="text-xl font-bold text-center mb-2 flex items-center justify-center gap-2">
+                                <i data-lucide="cpu"></i>
+                                🧠 The "Brain"
+                             </h4>
+                             <p class="text-sm text-gray-200 text-center">
+                                Finds anomalies, clusters, and predictive patterns. Learns from all historical data.
+                             </p>
+                        </div>
+    
+                        <!-- Arrow -->
+                        <div class="flex justify-center">
+                            <i data-lucide="arrow-down" class="text-yellow-400 h-8 w-8"></i>
+                        </div>
+                        
+                        <!-- 3. Knowledge -->
+                        <div id="knowledge-box" class="bg-gray-800/50 p-4 rounded-lg border border-gray-600 transition-all duration-300">
+                            <h4 class="text-xl font-bold text-center mb-2 flex items-center justify-center gap-2">
+                                <i data-lucide="book-open"></i>
+                                📚 The "Knowledge"
+                            </h4>
+                            <p class="text-sm text-gray-200 text-center">
+                                Ingests all runbooks & KAs (like UC 1: KT Agent). Matches a problem to its solution and automates the fix.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Demo Connection -->
+                    <div class="mt-8 pt-4 border-t border-gray-500">
+                        <p class="text-xs text-yellow-200 text-center italic">
+                            **Your Demo:** The demo you saw used this framework. It ingested a **log file (Input)**, the **'Brain'** found the "Disk Space" pattern, and the **'Knowledge'** base pulled the correct runbook.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- 
+            ==================================================
+            COLUMN 3: Utilities (Business) Transformation
+            (from GenAI_Utilities V1.1.pptx)
+            ==================================================
+            -->
+            <div class="flex flex-col gap-6">
+                <!-- Column Title Card -->
+                <div class="bg-gray-800 p-6 rounded-xl shadow-xl border border-green-900/50">
+                    <h3 class="text-2xl font-semibold text-green-300 mb-4 text-center flex items-center justify-center gap-3">
+                        <i data-lucide="briefcase"></i>
+                        Application 2: Utilities Business
+                    </h3>
+                    <p class="text-center text-gray-400">Applying the *same* framework to solve core client industry challenges.</p>
+                </div>
+                
+                <!-- Use Case Card: Predictive Delinquency -->
+                <div class="use-case-card bg-gray-800 p-6 rounded-lg shadow-lg border border-transparent transition-all duration-300 transform hover:scale-103 hover:shadow-2xl hover:border-green-500 cursor-pointer"
+                     data-links="input,brain,knowledge">
+                    <h4 class="text-lg font-bold text-green-300 mb-3 flex items-center gap-2">
+                        <i data-lucide="user-x"></i>
+                        Predictive Delinquency (UC 6)
+                    </h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><strong class="text-yellow-300">Input Data:</strong> Payment history, consumption trends, CRM data.</li>
+                        <li><strong class="text-yellow-300">Prediction:</strong> "Continuously evaluates and scores customers' likelihood of becoming delinquent."</li>
+                        <li><strong class="text-yellow-300">Automated Action:</strong> "Triggers proactive engagement, e.g., 'Offers payment plan to at-risk customers'."</li>
+                    </ul>
+                </div>
+
+                <!-- Use Case Card: Billing Exceptions -->
+                <div class="use-case-card bg-gray-800 p-6 rounded-lg shadow-lg border border-transparent transition-all duration-300 transform hover:scale-103 hover:shadow-2xl hover:border-green-500 cursor-pointer"
+                     data-links="input,brain,knowledge">
+                    <h4 class="text-lg font-bold text-green-300 mb-3 flex items-center gap-2">
+                        <i data-lucide="receipt"></i>
+                        Billing Exceptions (UC 5)
+                    </h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><strong class="text-yellow-300">Input Data:</strong> SAP IS-U billing exception logs.</li>
+                        <li><strong class="text-yellow-300">Prediction:</strong> "Classifies exceptions (data error, estimation issue) using AI pattern recognition."</li>
+                        <li><strong class="text-yellow-300">Automated Action:</strong> "Generates a resolution suggestion or full automation, e.g., 'Retry after data sync'."</li>
+                    </ul>
+                </div>
+
+                <!-- Use Case Card: Missing Meter Reads -->
+                <div class="use-case-card bg-gray-800 p-6 rounded-lg shadow-lg border border-transparent transition-all duration-300 transform hover:scale-103 hover:shadow-2xl hover:border-green-500 cursor-pointer"
+                     data-links="input,brain,knowledge">
+                    <h4 class="text-lg font-bold text-green-300 mb-3 flex items-center gap-2">
+                        <i data-lucide="gauge-circle"></i>
+                        Missing Meter Reads (UC 2)
+                    </h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><strong class="text-yellow-300">Input Data:</strong> MDM, AMI, and SAP IS-U data.</li>
+                        <li><strong class="text-yellow-300">Prediction:</strong> "Detects missing reads, negative consumption, and unusual spikes."</li>
+                        <li><strong class="text-yellow-300">Automated Action:</strong> "Suggests corrective actions, e.g., 'Re-ping the meter' or 'Create field SVN'."</li>
+                    </ul>
+                </div>
+
+                <!-- Use Case Card: Tampering & Theft -->
+                <div class="use-case-card bg-gray-800 p-6 rounded-lg shadow-lg border border-transparent transition-all duration-300 transform hover:scale-103 hover:shadow-2xl hover:border-green-500 cursor-pointer"
+                     data-links="input,brain,knowledge">
+                    <h4 class="text-lg font-bold text-green-300 mb-3 flex items-center gap-2">
+                        <i data-lucide="eye"></i>
+                        Tampering & Theft (UC 4)
+                    </h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><strong class="text-yellow-300">Input Data:</strong> Smart meter data, GIS, weather data.</li>
+                        <li><strong class="text-yellow-300">Prediction:</strong> "Detects unusual consumption drops or zero-consumption patterns. Assigns 'Tamper Risk Score'."</li>
+                        <li><strong class="text-yellow-300">Automated Action:</strong> "Prioritizes field inspection based on probability."</li>
+                    </ul>
+                </div>
+
+                <!-- NEW: Use Case Card: Data Latency -->
+                <div class="use-case-card bg-gray-800 p-6 rounded-lg shadow-lg border border-transparent transition-all duration-300 transform hover:scale-103 hover:shadow-2xl hover:border-green-500 cursor-pointer"
+                     data-links="input,brain,knowledge">
+                    <h4 class="text-lg font-bold text-green-300 mb-3 flex items-center gap-2">
+                        <i data-lucide="clock-3"></i>
+                        Data Latency (UC 3)
+                    </h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><strong class="text-yellow-300">Input Data:</strong> Real-time data flow logs.</li>
+                        <li><strong class="text-yellow-300">Prediction:</strong> "Predicts latency and bottlenecks before they occur." "Forecasts incidents."</li>
+                        <li><strong class="text-yellow-300">Automated Action:</strong> "Automatically restart the failed jobs."</li>
+                    </ul>
+                </div>
+
+                <!-- NEW: Use Case Card: Inaccurate Master Data -->
+                <div class="use-case-card bg-gray-800 p-6 rounded-lg shadow-lg border border-transparent transition-all duration-300 transform hover:scale-103 hover:shadow-2xl hover:border-green-500 cursor-pointer"
+                     data-links="input,brain,knowledge">
+                    <h4 class="text-lg font-bold text-green-300 mb-3 flex items-center gap-2">
+                        <i data-lucide="database-zap"></i>
+                        Inaccurate Master Data (UC 1)
+                    </h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><strong class="text-yellow-300">Input Data:</strong> SAP IS-U master data tables (BP, CA, etc.).</li>
+                        <li><strong class="text-yellow-300">Prediction:</strong> "Flags anomalies such as missing zip codes, email, mismatch in account class."</li>
+                        <li><strong class="text-yellow-300">Automated Action:</strong> "Recommend merges and reuse based on justification and confidence score."</li>
+                    </ul>
+                </div>
+
+            </div>
+
+        </div> <!-- /end grid -->
+
+    </div> <!-- /end container -->
+
+    <!-- 
+    ==================================================
+    JAVASCRIPT FOR ICONS & INTERACTIVITY
+    ==================================================
+    -->
+    <script>
+        // Wait for the entire window (including scripts) to load
+        window.addEventListener('load', () => {
+            
+            // 1. Create all Lucide icons
+            // This ensures lucide is defined before we try to use it.
+            if (typeof lucide !== 'undefined') {
+                lucide.createIcons();
+            } else {
+                console.error('Lucide icons script could not be loaded.');
+            }
+            
+            // 2. Add hover-highlight interactivity
+            const components = {
+                'input': document.getElementById('input-box'),
+                'brain': document.getElementById('brain-box'),
+                'knowledge': document.getElementById('knowledge-box')
+            };
+            
+            const cards = document.querySelectorAll('.use-case-card');
+            
+            cards.forEach(card => {
+                // All cards will highlight all components, as they are all
+                // products of the full factory pipeline.
+                const links = ['input', 'brain', 'knowledge'];
+
+                card.addEventListener('mouseenter', () => {
+                    // Highlight linked components
+                    links.forEach(link => {
+                        if (components[link]) {
+                            // Apply highlighting classes
+                            components[link].classList.add('ring-4', 'ring-yellow-400', 'shadow-2xl');
+                        }
+                    });
+                });
+                
+                card.addEventListener('mouseleave', () => {
+                    // Remove highlight from all components
+                    Object.values(components).forEach(comp => {
+                        comp.classList.remove('ring-4', 'ring-yellow-400', 'shadow-2xl');
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>

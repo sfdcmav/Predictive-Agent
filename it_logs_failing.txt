@@ -1,0 +1,7 @@
+[2025-11-12 10:05:01] [INFO] [SAP-PI] Message received from 'SysC'
+[2025-11-12 10:05:02] [WARN] [SAP-Basis] DB lock wait time > 1500ms
+[2025-11-12 10:05:03] [INFO] [SAP-PI] Message processed successfully.
+[2025-11-12 10:05:04] [WARN] [SAP-Basis] DB lock wait time > 2100ms
+[2025-11-12 10:05:05] [INFO] [SAP-PI] Message received from 'SysD'
+[2025-11-12 10:05:06] [ERROR] [SAP-PI] Message failed. PI Queue 'XBQ_RECV' is stuck.
+[2025-11-12 10:05:07] [CRITICAL] [SAP-PI] All PI channels blocked.
